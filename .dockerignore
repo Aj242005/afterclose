@@ -1,0 +1,15 @@
+.git
+.github
+.venv
+.impeccable
+backups
+**/__pycache__
+**/node_modules
+frontend/dist
+*.log
+.env
+.env.*
+!/.env.example
+data/*
+!data/ui_payload.json
+!data/issued_forecasts.json

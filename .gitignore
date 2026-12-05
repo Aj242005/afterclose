@@ -6,9 +6,14 @@ frontend/dist/
 *.log
 kaggle.json
 kernel-metadata.json
-forecast-consumer/package-lock.json
-data/
+data/*
+!data/ui_payload.json
+!data/issued_forecasts.json
 backups/
 .impeccable/
 __pycache__/
 .venv/
+.vercel/
+
+.vercel
+.env*

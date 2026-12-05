@@ -1,0 +1,468 @@
+[
+  {
+    "symbol": "ASIANPAINT",
+    "asOfDate": "2026-12-04",
+    "lastClose": 2576.3,
+    "priceReturnPct": 0.065853,
+    "priceOnlyClose": 2577.9972,
+    "recentVolatilityPct": 1.479427,
+    "architecture": "lstm",
+    "shrinkage": 1.0,
+    "status": "experimental",
+    "targetDate": "2026-12-07",
+    "cutoff": "2026-12-05T08:19:58+00:00",
+    "predictedClose": 2572.609,
+    "newsAdjustmentPct": -0.209223,
+    "newsStatus": "experimental_adjusted",
+    "newsScore": -0.65,
+    "candidateNewsShiftPct": -0.209223,
+    "klProxy": 0.01,
+    "epsilon": 0.01,
+    "previewClose": 2572.609,
+    "evidence": [
+      {
+        "id": "26a91a0fc28bad631c42",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdVVtQjlFc24yeVUwZnllQjRPTEZvM3RraDlXbnlkQUxUeUxaaUNEY0lTZDZBUVBWaEhGMjNSbTdnZ2l6WVZIa3N4S1BpYWw5ZVJDa0lVOTE1S0FDWGVZaE5kMXJxc1hRQnNILVdnUHVGbjJBelVhYjBDeVRxWFZYcUNDUVRlN0VfOG12RVV3SnBDcG53WFVNVHAxcW45eFgxeDRBeHZhTmc?oc=5",
+        "evidence": "Asian Paints fall as crude oil jumps 7.8%",
+        "direction": -1
+      }
+    ],
+    "action": "hold",
+    "issuedAt": "2026-12-05T08:19:58+00:00"
+  },
+  {
+    "symbol": "HDFCBANK",
+    "asOfDate": "2026-12-04",
+    "lastClose": 862.1,
+    "priceReturnPct": 0.078614,
+    "priceOnlyClose": 862.778,
+    "recentVolatilityPct": 1.63006,
+    "architecture": "lstm",
+    "shrinkage": 0.5,
+    "status": "experimental",
+    "targetDate": "2026-12-07",
+    "cutoff": "2026-12-05T08:19:58+00:00",
+    "predictedClose": 862.4485,
+    "newsAdjustmentPct": -0.038195,
+    "newsStatus": "experimental_adjusted",
+    "newsScore": -0.093726,
+    "candidateNewsShiftPct": -0.038195,
+    "klProxy": 0.000275,
+    "epsilon": 0.01,
+    "previewClose": 862.4485,
+    "evidence": [
+      {
+        "id": "e6e7ef0c0d0504a60fb1",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVGFGa0ZrUlY1U0ljc2RKT0RuTGJwazQwWUEwMjJlcTg1aGRzVkhBdmh5aWNGV2VqYXFxS3l4VWxxUVVCYXdDWmt0TjJmT01PY3c0VS1JNm5vMlFXSnlyWl9yWFhmZjc3WC1KakpaUmt5dF95T3k2ZjJlZGhyRE5fOW96bGZVbjE3ZjRNZV9CTGJJVXAwSk5TcmVSclVtZTE1TW5YaGJUWnJZYzZ6Q2c1VGJNTmpHU28xZjFTbnpIVkZuTVlCSm5PclhGNWhJYnlPR0kxQXNjNmR0MHVIWlJ0V1dqVlhPYlZOMHRUUzlsS3JQRV92OWc?oc=5",
+        "evidence": "RBI said on gold loans",
+        "direction": 0
+      },
+      {
+        "id": "c6b6f3c587959957efe7",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQzA4NDEwTno1MHgzYllPOVFRb3JtM29yNjR2TTJEYko3UFk0VWRVeDRJZWxKN3dUNHpRbUoxODE2N1BzU1FGMVM5VnNIQ0hwaEZsZ3MwbEhySHJvVVZDQUVCbHJKNlJjUDBLcVlQWk5McjhOVFJISVlNYkhvdjVHVlRxX1dXOFBQVWpxbmFiU2lqUi1NN1U4eFB0SV9IdTE2V1BwcDdmREhINUNPR2JDMEQzUUtINE5aRkMwNHUzOW1VQk1nYUU5blNOeTI5MDZ5TlJiSWR0TXg3UdIB3wFBVV95cUxOaHBFUUVIQzdVZWhHazRyaENfOVpzd2ZTaVpEZkgtQTcwTE9TdVpzSDdnYzd3VTQ0aV80OE5aSjFIQzhPZms4Smd1eG9ETTdaMTJRV0w5all2TVYxVUFuR3h5dm1MOTlWRXJyU2xRZGtfOW5PQUw3eVdkMm5zNlVXZ0t5X080SmV4Vk5MbXdNVk9EMUNVTHc3dmh4OGZtYmpQQlg1ZjhoUGM0LXQxNkROanhoQkU3WF8wVlEtcklwY3dHT3FmTk1lUTVERURWTE9JY0NzMTdWbjdlN3dSUXNN?oc=5",
+        "evidence": "Rs 35 lakh vanished from locker",
+        "direction": -1
+      },
+      {
+        "id": "8812c32785cea08e92d3",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQei1DblhCN2RrX0NER2wwc1lzRTFNMWpfaUZLMnNkaFRZUGtwTzN3cnNkbWNYVmh6YzBSa2JqUEZTb2toOXNwRUpVQmVGYUszbVZOVjJwYmhZV2l1aW8wLUFXMDRmQWgya2FXQnM4Y19SZkFjaUNzd2Y2QkJmM1ZUUTdGdmtQNFpxaWFSLWRNOEtVdzRYSkpFb2ZJS1lmNG9I?oc=5",
+        "evidence": "Secures HDFC Bank Term Loan",
+        "direction": 0
+      },
+      {
+        "id": "17aebe0589adcd0e6e89",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMWJNSWZaWUt6VEhIMDR1WlRFbjJCSUkweHV2SXpidVQzVm5GNVgzYVowc1ExSjhnMmwwX3pmSEg0VER5NVJmMFJ4ZThiVzNGMW82aDJpRmNiRTdiUFlwdmJNanBQeVZDa3d4dlZTbmNuNGh4Mm81Z0wtcVlmQUgydmxXcmJvbHBCUVQzaTk4UVc5Zm8xeDNpeUNiWFNpcGt6WU41M2Q1TkZRejZYQl82bUFtcVdlMEJsOHF0bVg5Yw?oc=5",
+        "evidence": "Earning Revision",
+        "direction": 0
+      },
+      {
+        "id": "492d8269129ad366c312",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNENGZG5mLTVnRHlSMU9lb3JuVDdma2gxaVJnYXItTU5fSXVoc1F3SktxLWgwTkdGMGNNa0E5U3hLSTJrT0JsbmdlRUItSEJoRC04MnYtZksxLXRfQ3ZVM19sellIbU5yeW5XTFR4eVN5N2wxd1RpV25WeUVyUTNHU1ZyRQ?oc=5",
+        "evidence": "New Rules From January 2027",
+        "direction": 0
+      }
+    ],
+    "action": "hold",
+    "issuedAt": "2026-12-05T08:19:58+00:00"
+  },
+  {
+    "symbol": "HINDUNILVR",
+    "asOfDate": "2026-12-04",
+    "lastClose": 2207.0,
+    "priceReturnPct": -0.042671,
+    "priceOnlyClose": 2206.0585,
+    "recentVolatilityPct": 1.59447,
+    "architecture": "lstm",
+    "shrinkage": 1.0,
+    "status": "experimental",
+    "targetDate": "2026-12-07",
+    "cutoff": "2026-12-05T08:19:58+00:00",
+    "predictedClose": 2207.1148,
+    "newsAdjustmentPct": 0.047874,
+    "newsStatus": "experimental_adjusted",
+    "newsScore": 0.120101,
+    "candidateNewsShiftPct": 0.047874,
+    "klProxy": 0.000451,
+    "epsilon": 0.01,
+    "previewClose": 2207.1148,
+    "evidence": [
+      {
+        "id": "6a2b146d39e70868525e",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcnlTWDZWRHJ1czhlQnMtU0lYM1FyamdJLUxOa3BhY2pYeEt2WTBucGNDS2hBcEFMeWxoYXFNbFVlUVBzOEJOUnR3d09hVVN6WWo1d19Obl9LMHM4eVlIYVV3OFgyb2k5cGJIYlhKb3lscEhwRFNaWWJSWl9Lb21lM3F1MkZzbC1lT041dUEzV3BpRFNfbEdJSzJEcTVIX0Z6RUE?oc=5",
+        "evidence": "brews a new protein range for Knorr soup",
+        "direction": 1
+      },
+      {
+        "id": "8d626893cfcf0656c4f5",
+        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPMklGWmFQekJjY0FKWFJQQTVSZzRpaGFvRVNaeUlfVnNybmdyakZvcHYtVUZhUlZLQVJZZkZSS242djV6ODRlcFZVQkphb0hrTGQzT0JsUXRUamhOeDNhTHkxWmw5LUszdzlydm02ZW9adkRMVXllSVRkY0pSWFRTbVBHREZfWkNEOFhadFJEQ3JpZlRjdlR5X1NtSWVQN05JRW11NDJyNmtDUENUbE5ya1dpM3c2YUpxa0cwZGpzMlUtNklDSktlWkk2M1I3anlRQXJKV3VQTUU4Y0JrdUxNTTBYU0RWNDhMWTVDZXYtLUlzV2std2JxYlJVaEU2NTFSX243MjVVTmdzNW5hUWc?oc=5",
+        "evidence": "sharpest fall in promoter holdings",
+        "direction": -1
+      }
+    ],
+    "action": "hold",
+    "issuedAt": "2026-12-05T08:19:58+00:00"
+  },
+  {
+    "symbol": "ICICIBANK",
+    "asOfDate": "2026-12-04",
+    "lastClose": 1663.0,
+    "priceReturnPct": 0.210517,
+    "priceOnlyClose": 1666.5046,
+    "recentVolatilityPct": 1.741825,
+    "architecture": "cnn-gru",
+    "shrinkage": 1.0,
+    "status": "experimental",
+    "targetDate": "2026-12-07",
+    "cutoff": "2026-12-05T08:19:58+00:00",
+    "predictedClose": 1670.6148,
+    "newsAdjustmentPct": 0.246331,
+    "newsStatus": "experimental_adjusted",
+    "newsScore": 0.593455,
+    "candidateNewsShiftPct": 0.246331,
+    "klProxy": 0.01,
+    "epsilon": 0.01,
+    "previewClose": 1670.6148,
+    "evidence": [
+      {
+        "id": "51bb5f28cafb57d2acb1",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUHRtREVNRzJ0X0VOb0JnbU5ETC1zOWN3TUtfVTdnZU9nQVZpNWNaZEpiZ2p1eXphaG5FUU1ESjVmd0l0TDc4bDdJN0Y4d090WXVtZXJxZjNtTjF4Qy1oeWJWMnFaSGNNaDI1QnBmMENtbHBIRVJXZzRLTFJGTG1QbFRHUktKQ3gyOS1ORWo2U0dLb3pjNnduSGs5WWZEZDh4YXRjRmlFTkYzWTNGVmhiS3o0WVdhaWtydDdOTDhZTHZmbmtsSjVuSHVrR2V4Zks1UXVCTWpBOS1lM2JXSzRXak1uTzlKZmZEdkNieG1NTVJwZWRDOWFVTFdZNkFacHB6Q1HSAYcCQVVfeXFMTXpNQ2RrS3dfS3pMMGhESHZoQW9oWTUtWk5IYnY3VXBwYlphbVB4eFF3clZ5cDJRZ0pURVBEUVRUeml4Ykl5ak9GVVI2T0w0Y2x6ODdGbk5seElHYnBFYWlyR0Y2a21rTkxaYXdNZVpXc1hjUXFvbDBSQVZDZUNSTjdKUldGUkx5ejhsU2g0ZHNjdGJhYlB1cm9Mdk9LNUtFWk1UbjVHVVNyd1oyUllBaGdkN2ZxY0YwNDVPaFlQc0R5V3I5c1NLTHVOSk1Ib1F1cDZEaE95RGRFamZuc1RFOWExYWpIbjlnZ0VBTENJVk1qYkFfNUdKaUZ5Y3V2QUlLT1g2VzVLdkU?oc=5",
+        "evidence": "rise up to 3% on RBI MPC's 50 bps hike decision",
+        "direction": 1
+      },
+      {
+        "id": "37e7b2a536360a663397",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPRXB1dkFFT29sdndBMVBIN1ZibXptRWQ3aGVLSzdYWFZRbW5sVWtIU0RpeG9kdV9aUjhsckNhU0hOaXBWMjZUWkNCWmlJTld5clh2SW9GTTh3Umd3Wl9kUlhZQXcybFdQUWZpX3VtQUx0X2p1YmpITkxJZ1JYZjRpZUtCb0pKMW9xV3hyVmx1dWI0NEc1SkNMc3pONEM0YkttZnhOR2lPVXUtX2pRZzdQX0ZYWGQwWkFTV1V1eXFrT2R1WV9wd2szb1BPTU56WHVJU1MxY1dvWUhEN2c5Wk5pVzlRTmJ4WksxV0pEejhSWnk4b2thTVJsc1cxU0RuZk1yekJrUg?oc=5",
+        "evidence": "to hike select savings account cash transaction charges",
+        "direction": 1
+      },
+      {
+        "id": "17aebe0589adcd0e6e89",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMWJNSWZaWUt6VEhIMDR1WlRFbjJCSUkweHV2SXpidVQzVm5GNVgzYVowc1ExSjhnMmwwX3pmSEg0VER5NVJmMFJ4ZThiVzNGMW82aDJpRmNiRTdiUFlwdmJNanBQeVZDa3d4dlZTbmNuNGh4Mm81Z0wtcVlmQUgydmxXcmJvbHBCUVQzaTk4UVc5Zm8xeDNpeUNiWFNpcGt6WU41M2Q1TkZRejZYQl82bUFtcVdlMEJsOHF0bVg5Yw?oc=5",
+        "evidence": "Earning Revision",
+        "direction": 0
+      }
+    ],
+    "action": "hold",
+    "issuedAt": "2026-12-05T08:19:58+00:00"
+  },
+  {
+    "symbol": "KOTAKBANK",
+    "asOfDate": "2026-12-04",
+    "lastClose": 529.95,
+    "priceReturnPct": 0.052169,
+    "priceOnlyClose": 530.2266,
+    "recentVolatilityPct": 1.460769,
+    "architecture": "lstm",
+    "shrinkage": 1.0,
+    "status": "experimental",
+    "targetDate": "2026-12-07",
+    "cutoff": "2026-12-05T08:19:58+00:00",
+    "predictedClose": 530.5169,
+    "newsAdjustmentPct": 0.054755,
+    "newsStatus": "experimental_adjusted",
+    "newsScore": 0.149934,
+    "candidateNewsShiftPct": 0.054755,
+    "klProxy": 0.000703,
+    "epsilon": 0.01,
+    "previewClose": 530.5169,
+    "evidence": [
+      {
+        "id": "f4cd8a6408aaa98a1368",
+        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNTS01TlE0N3R5MHJxbDJWYldvLWxzNExEVDh5bU1pT1FTclNmek5mRHpsT29oSXFJcHhKSmRVV3JmOGN6SllDYURzVHRuUlVYR1lUYUVwNU80TWZuS243dGxJV25aVHpxSGtMUGxYSnY1dW9vVVllUkp3bGNuZWNuU3IyZ0lFR0otTXNLYmdHalE3R1BpaF9qWXNERURSbUplUTFVZUg4NEFnSHltTEo2T0FzdFEwTjFEckpFbjdLSFhVamVhUVpnSDc3MjVqU0lqXzVvVGdwU1BPSFBrVXZTbXh0cXNDWjRDeFVJejdRMWdZY19tSUpIOHRGT095MllNWGg3dDdsQlNjNldISUJZ0gGUAkFVX3lxTE9xX1EwOWFuMnFkRktxRkFVdEVkajVQZE9fQy1VQ3RfeDRUV1EtUXZOMUd5ZnQ5TmRDRzMyeUVibE9VOEV5UUlBcG9aU0VINlVEZlpmdzRFemtBWkJaWXpaVTZKVTh2dTNrMXhqY0RCNXdscXBGOWUzVFRNa0JiMWpLX1JRLXZoVE1HT240bDc1NjJIc05tXzhiaE5JSVhIdVN2R0lZQzlfaDBWSmNTYzdocGY3YWVSb3htV3lKc0dCOXFNeTNrRFlCeTJqOGpEYXNSZ2lUcmRraW5NSFZLR0c1S3lmdkFVUUt6c2RrV2x3WmJ3UlhnMnNtZXFjcGd6V1pDdTZCN1dvaXoyc0lnS1lJaklURQ?oc=5",
+        "evidence": "Kotak Mahindra Bank among top gainers",
+        "direction": 1
+      },
+      {
+        "id": "372aca7dd6f9a5aaeda5",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTjdRaDhRa0VXOVE0a3l5aHBOa0dGaEtWblRrOEhOajFfbHJVTmRZQVN5aWJWcUJQR1FFaU1ZdVlvWTI0WE5YTzk3d1FfbjVfQ0hnMlBCTDNiOUpZNzJ6ZC1XcUdTSUNSYVZ1UFRQTnNaZkxfU2lUMV9SejJNYmhZSW1qVkdtSjEyWmQ3WnE1cDJROVNha2xnTlFkSExqUzZmXzdta3RKckZpUlF1ZXNxSjBCcVdMb011a0E?oc=5",
+        "evidence": "accepts resignation of group general counsel",
+        "direction": -1
+      },
+      {
+        "id": "ba2c5a41687bda33d92e",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWkJvLW1iV2V1b0VheWtUcndkRWk3OUJwXzBQZExMXzZJNlRtdDBWd1JXT0k0T0JHcmloMWJZZGdvWFh1Q1BZUDlQa0JwYU9iOVYyZ1RmRGRUYTJWTVdXdzBZNFhIVGpGeXJobnZmcHAyVlNQN3FxaFItTWV1elVYTjBYd3FWSjdsZWZDS0hwd1l6eGR6d1V6U2xKSnFZZjhvb29ja3JHd002U2R3ZnpDRElEY3JtMjVsTzJoQUZ5MmVsbFhi?oc=5",
+        "evidence": "pays \u20b9114.45 crore interest on senior unsecured bonds",
+        "direction": 0
+      },
+      {
+        "id": "c2a865459c8235fec01b",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSTlNN0NyRE82YmRIa0Z0cGkxZTJPN2xDeVAweGdEMG8wUkxsSlV1NXFyQ3dwaS1zMVNaOHgzeFFRaWJoR2poaWR1RUVadzEtVm1iNmNmM2FXaUZhX3R1dDZkdl9LMWJTQW1LWGlLX013X1dWOFBEbjdTQUs3dW1UeDl1S1hwQjZiVWs3NGR2SXcwN3VNQU53RXlaZC1sNUh0dDZ2ODNyQU1ScTA?oc=5",
+        "evidence": "Anoop Chand Joins Kotak Mahindra Bank",
+        "direction": 0
+      }
+    ],
+    "action": "hold",
+    "issuedAt": "2026-12-05T08:19:58+00:00"
+  },
+  {
+    "symbol": "LT",
+    "asOfDate": "2026-12-04",
+    "lastClose": 4110.7002,
+    "priceReturnPct": 0.005883,
+    "priceOnlyClose": 4110.942,
+    "recentVolatilityPct": 1.345071,
+    "architecture": "lstm",
+    "shrinkage": 1.0,
+    "status": "experimental",
+    "targetDate": "2026-12-07",
+    "cutoff": "2026-12-05T08:19:58+00:00",
+    "predictedClose": 4118.7694,
+    "newsAdjustmentPct": 0.190222,
+    "newsStatus": "experimental_adjusted",
+    "newsScore": 0.8,
+    "candidateNewsShiftPct": 0.190222,
+    "klProxy": 0.01,
+    "epsilon": 0.01,
+    "previewClose": 4118.7694,
+    "evidence": [
+      {
+        "id": "cc0cc9a737daddcd6674",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWXZrbUI2elF5OE5aZGJlYll5V1lNQkQ0S0h2M0RfOVJucEY0SEhXcXRiMmFwSHRXdUVlb1NHbHlBN1F5Sm4yazExaE9ON0VPazdQTms2OHRSOHozeGhmMW1nN0FublJlcHBIbjJsR0FPVUg3dnp4WlZLQzc5cHVOWHZnczRLSmxLMmR5NWRLSHFpMW1NczdzVVlRdEY0dVVmX1hYZmlYSy1hYWJpWExBcktWNA?oc=5",
+        "evidence": "major Bengaluru airport order",
+        "direction": 1
+      },
+      {
+        "id": "c4fb65637ba1784ad052",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOME0wT2xtalpnSk5MaEZiTVYzVVFkZ25WV2hSbWdySWlHUUVhR0o0a3JESk5nUUVYUEdNdVY3ZHcyZzdlVWxnR2gya2xtM1dYOWhGRmZVME1STzUzaGwwWjdrVGVJeFpqTHlRVVJkUXdMSVVVX0RmbURaZDRiMEVBRHBtNWdadUZJbjg1dzJZUk93a3o2TTRJWW5uY3Bac2pRWndzZXB0dzc?oc=5",
+        "evidence": "build two corvettes for the Indian Navy",
+        "direction": 1
+      },
+      {
+        "id": "d5ebe7b19dd30508f28e",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTkFIRmUzbzVCNTNrVUdOX0k0TGdsMW5WZTYxWHc3eU92ZUg2V1U1MGN5d2N3Z0s5dzdhcVBXaGJuamNiMDZVNXVfcTZSZjFacTYzQWNlQWxnM3FZekNSVXVlOEV5SGpJR3llUEp0U29PVFJ5N3lVdGdwdGNGLXoxX2NUQkl2OTAxb0wxRWFISWZjWlJ5LU5VdDNFcmxNbElDTkFJdnBYcmNSRncwdWpLNHFFNXJLb3UtMHkzeWxFZmtfUdIByAFBVV95cUxPODdYdE1Ic2tvTUlmaE9vQ3FuZm4yM3cwWGxWd2dXSURmd0dtbDF0ZHlKX014dlRGU3hfbi1pcHFXWElBeGpCRHNZblhCMVp3bE9HY2RDX2FRM3FqZmhaYkE4Z0p3cEFSWWlJSUJzdFdhOV9fVFFZNFpYMmFfem1tVHRpbnVmUHJrcTN5SDR2QlRRTVpDUHkxX011bTdBbDgyRGQ4RTRxYU1hN21NWTcyOVoyVXA2ZmdXVUtGUExwWlQtZ2VaaUw5OQ?oc=5",
+        "evidence": "CLSA names BEL, L&T, HAL preferred picks",
+        "direction": 1
+      },
+      {
+        "id": "420e55e18a1b06f60cd7",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTktqZks3dkw3enA2M1J6UGJLRlBtT3pnWkdqMkFZUU1HTTcwVURBcjRDQUJOZFV4a1FuZ1ZwNk1nR2xxd3A0VGtNS0dZTXBfLXh1VDVmY002NGpFNlZTYU5YeGhDZmpoTkdKdUJlVXFQNG5aNFo5WEdtTUwwb1g1X2RRZGd3NVdsa3RGWjY2WHBFMVlfYWhzaTg0RmpPaUpLUEtwbjN30gGzAUFVX3lxTE9tX0JPaXJjNXlhTk40UE95TGRHSlpya1ZvNXl6anAtd3Z4VmxQUTc5b0YwR3BJYXFjWXpqRUNkTE1jdUdjNS1jNHpQQklaM090Y0JaOWFpN1FRV1FlR2JGZzA2NHZJUjU2TVRNVU4wSnhnSG12MDJON0RJSU9VTmtwVUUzclBwd1BrUmRFQl90OGZidmtkekNXU3lHV2xEelVQLXNCV3pyTDJzMFpBNzZRZkF3?oc=5",
+        "evidence": "bags KIA T2 expansion order",
+        "direction": 1
+      },
+      {
+        "id": "dae448d3e68cadcf07da",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWGlVbS1iWTUzMVR2QzBzWUNja2VDTkRmR1lTYS1Vc3hoeVVHVGpmODk5SlYtSkxEZmlhbVJqQ19CSzFQVDR2SHNJUUdlZERDQTQxakVnM0U1NWZjel9wR0JhUThJeXgzUGZidXptdzVHOGl0RktwQXliSnRpNWtaUWVDR1cwaFlRR0VUNWVPaEhLNnRsaWloMHZrY2FudjBGZkJfZlUyOGlWRVpIXzdqNDBOeDBLelcxWTE4X3pVQ2o1dDhfbXRqMl9uRjhBNFlncWxpWmhnODM3NWN4ZHfSAd4BQVVfeXFMTVhpVW0tYlk1MzFUdkMwc1lDY2tlQ05EZkdZU2EtVXN4aHlVR1RqZjg5OUpWLUpMRGZpYW1SakNfQksxUFQ0dkhzSVFHZWREQ0E0MWpFZzNFNTVmY3pfcEdCYVE4SXl4M1BmYnV6bXc1RzhpdEZLcEF5Ykp0aTVrWlFlQ0dXMGhZUUdFVDVlT2hISzZ0bGlpaDB2a2NhbnYwRmZCX2ZVMjhpVkVaSF83ajQwTngwS3pXMVkxOF96VUNqNXQ4X210ajJfbkY4QTRZZ3FsaVpoZzgzNzVjeGR3?oc=5",
+        "evidence": "bags \u20b95k cr-10k cr order for Bengaluru airport's Terminal 2 expansion",
+        "direction": 1
+      }
+    ],
+    "action": "hold",
+    "issuedAt": "2026-12-05T08:19:58+00:00"
+  },
+  {
+    "symbol": "RELIANCE",
+    "asOfDate": "2026-12-04",
+    "lastClose": 1341.6,
+    "priceReturnPct": 0.024763,
+    "priceOnlyClose": 1341.9322,
+    "recentVolatilityPct": 1.925053,
+    "architecture": "lstm",
+    "shrinkage": 0.5,
+    "status": "experimental",
+    "targetDate": "2026-12-07",
+    "cutoff": "2026-12-05T08:19:58+00:00",
+    "predictedClose": 1340.462,
+    "newsAdjustmentPct": -0.109625,
+    "newsStatus": "experimental_adjusted",
+    "newsScore": -0.227786,
+    "candidateNewsShiftPct": -0.109625,
+    "klProxy": 0.001621,
+    "epsilon": 0.01,
+    "previewClose": 1340.462,
+    "evidence": [
+      {
+        "id": "67e755a20eba26afac6b",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZ1JyTjZCc29Hd3RQTnUyTEk3TVFlam9ueHFhNjhEajdTY2VvSW5nR3hLOXFiUWdtaFg1NFNjVGRTOVNIRlI4MVE5NmppaWtyM3BMblZJSllDTGY5Q19wN3FlRkhOVUhFSjlsZjhReHI3azVxaHUtTFZ1MzROX0N5ZXowdXV3YkdiUUU3am1vYzN3RlZqMWtFczFLb1dXSWxYTDU4Zml4QnRId3owN2I3bF9TZzNCcmdDbldfSVJnUW5RSlFUYVFtdHBkZUtwX3VFMWxBYnVpa2pRblNpcmtZaWNmbmdIR1loX0RqTXNaMng2b2R0OWRicXpqUGY?oc=5",
+        "evidence": "SC defers for Dec 11 hearing",
+        "direction": 0
+      },
+      {
+        "id": "5c933ea05256a2a79603",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcUVWSVhBSUF5ck9OVE5HQTJQSVV0dG44bmJMVUxXU0h6cXdoYWZLWFlzdWJsengzR1hPd3JzcHI0a3p0TXhDalZxYXo5TmstYlVHNXl0SUhrZlpNN0xMRm12MXNmbkExTGV1dU5IS0xZQ0dmSnlxY3FrZzQxdXk0RlV1b2xVRXc0SE1kcHJYZ1JyOTlQNzNWejFWQURRcjNSeFItLTU1aG8wVXpqdTU3SWhEbjZVR2pXTk1fWjhlTjRRa2hSWURDaExLMVFTUQ?oc=5",
+        "evidence": "plans Rs 120 billion bond issue",
+        "direction": -1
+      },
+      {
+        "id": "0ab2f18cd15b657ca2ed",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOX2drTlNqZEJNZ1oxaDBheW5RLV80dkE0elFBcjhtMDhwZ0FhU3pYRW9XWlNibHd1T2l5UVgxTHYtY2UwNl9WNU0wdzl2UG05MGlNSU53QWJlaG82QzlTdk16dGpFNEpGYk9oS0hGR2NNSlczb2JjWndfVDVPYW0zMTlNYlJjWC11aVJYQ1gybTFVazZFNnZWU0pLWVlYdE44Zmd3a2lONEE1MlkyZ0t0M0o2bkxvX0NMOHBZdHRRVTM3N3BnQWM3dW9jdmpobm9QMFAzYnZBTVNBdw?oc=5",
+        "evidence": "Joins Reliance Industries as VP and Head of IT, Digital and Automation",
+        "direction": 0
+      },
+      {
+        "id": "17aebe0589adcd0e6e89",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMWJNSWZaWUt6VEhIMDR1WlRFbjJCSUkweHV2SXpidVQzVm5GNVgzYVowc1ExSjhnMmwwX3pmSEg0VER5NVJmMFJ4ZThiVzNGMW82aDJpRmNiRTdiUFlwdmJNanBQeVZDa3d4dlZTbmNuNGh4Mm81Z0wtcVlmQUgydmxXcmJvbHBCUVQzaTk4UVc5Zm8xeDNpeUNiWFNpcGt6WU41M2Q1TkZRejZYQl82bUFtcVdlMEJsOHF0bVg5Yw?oc=5",
+        "evidence": "Earning Revision",
+        "direction": 0
+      }
+    ],
+    "action": "hold",
+    "issuedAt": "2026-12-05T08:19:58+00:00"
+  },
+  {
+    "symbol": "SBIN",
+    "asOfDate": "2026-12-04",
+    "lastClose": 1126.9,
+    "priceReturnPct": 0.056659,
+    "priceOnlyClose": 1127.5387,
+    "recentVolatilityPct": 1.489859,
+    "architecture": "lstm",
+    "shrinkage": 1.0,
+    "status": "experimental",
+    "targetDate": "2026-12-07",
+    "cutoff": "2026-12-05T08:19:58+00:00",
+    "predictedClose": 1127.991,
+    "newsAdjustmentPct": 0.04011,
+    "newsStatus": "experimental_adjusted",
+    "newsScore": 0.107688,
+    "candidateNewsShiftPct": 0.04011,
+    "klProxy": 0.000362,
+    "epsilon": 0.01,
+    "previewClose": 1127.991,
+    "evidence": [
+      {
+        "id": "51bb5f28cafb57d2acb1",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUHRtREVNRzJ0X0VOb0JnbU5ETC1zOWN3TUtfVTdnZU9nQVZpNWNaZEpiZ2p1eXphaG5FUU1ESjVmd0l0TDc4bDdJN0Y4d090WXVtZXJxZjNtTjF4Qy1oeWJWMnFaSGNNaDI1QnBmMENtbHBIRVJXZzRLTFJGTG1QbFRHUktKQ3gyOS1ORWo2U0dLb3pjNnduSGs5WWZEZDh4YXRjRmlFTkYzWTNGVmhiS3o0WVdhaWtydDdOTDhZTHZmbmtsSjVuSHVrR2V4Zks1UXVCTWpBOS1lM2JXSzRXak1uTzlKZmZEdkNieG1NTVJwZWRDOWFVTFdZNkFacHB6Q1HSAYcCQVVfeXFMTXpNQ2RrS3dfS3pMMGhESHZoQW9oWTUtWk5IYnY3VXBwYlphbVB4eFF3clZ5cDJRZ0pURVBEUVRUeml4Ykl5ak9GVVI2T0w0Y2x6ODdGbk5seElHYnBFYWlyR0Y2a21rTkxaYXdNZVpXc1hjUXFvbDBSQVZDZUNSTjdKUldGUkx5ejhsU2g0ZHNjdGJhYlB1cm9Mdk9LNUtFWk1UbjVHVVNyd1oyUllBaGdkN2ZxY0YwNDVPaFlQc0R5V3I5c1NLTHVOSk1Ib1F1cDZEaE95RGRFamZuc1RFOWExYWpIbjlnZ0VBTENJVk1qYkFfNUdKaUZ5Y3V2QUlLT1g2VzVLdkU?oc=5",
+        "evidence": "rise up to 3% on RBI MPC's 50 bps hike decision",
+        "direction": 1
+      },
+      {
+        "id": "e6e7ef0c0d0504a60fb1",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVGFGa0ZrUlY1U0ljc2RKT0RuTGJwazQwWUEwMjJlcTg1aGRzVkhBdmh5aWNGV2VqYXFxS3l4VWxxUVVCYXdDWmt0TjJmT01PY3c0VS1JNm5vMlFXSnlyWl9yWFhmZjc3WC1KakpaUmt5dF95T3k2ZjJlZGhyRE5fOW96bGZVbjE3ZjRNZV9CTGJJVXAwSk5TcmVSclVtZTE1TW5YaGJUWnJZYzZ6Q2c1VGJNTmpHU28xZjFTbnpIVkZuTVlCSm5PclhGNWhJYnlPR0kxQXNjNmR0MHVIWlJ0V1dqVlhPYlZOMHRUUzlsS3JQRV92OWc?oc=5",
+        "evidence": "RBI said on gold loans",
+        "direction": 0
+      },
+      {
+        "id": "79c805ded1089247d2c8",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOanA1c1J4aXphZGk3MHJNaS1peFpXSjBPN0ZGanRGTVVNYmNacmdKbHRvRF9RUG5leHV1a0J4dmlleEFFRWwyOWJvWnRKcXkzUEc0cW8xSHBkYV94aHRIRmFLaTN4dkluT0xQLWZUMEk2NWNjcVFkSWZ5ZEYtYjFzd1p3RGFOTUJkUjZ0STE4Tk9tNTZLNEE?oc=5",
+        "evidence": "$100 Million Loan Agreement",
+        "direction": 1
+      },
+      {
+        "id": "46cd86d6e30db7a3fcb9",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMlN5eDE1a0JCODNxbWExX2xFaldSSThQRlNtQ0pvc2FkY0dUeHJ2bzVRTHNCY29zck1USzlpUWNrNEhubXNRV0NibVBIX1BnV21VVHByeG5qUlJXbXJHa1NOQnMzcDh1RWh1LURSdVpoV1lYWXhxNUF1dHcwUEhBZWE3ZXRKTW1vclRTZ3RKUHlfU1NEeEZfUUk1OUhNVGNCYjhuN1JzOXlyemRNdWkxN0xnX3pXQ2VuU1pxem84OEZPa2ZETFVlZW5B0gHXAUFVX3lxTE9UQ3FGNS1EdWJkeWE0aHJGZURSbnNjOWVNZGhiU3pDVjF5MzV3T2NfX2ZDd0piN2hxaFN0M0d2bV9sdzdERHdyeGVZZE4waHFnQjVEaU5VRncwQUpMSXJMUmdwSEo0cWtyR3VOU0tmWURMY0VZZENENlFvOVA5QTdBV1p0V0xvX0FlMDlTOWZ0aFg0eHJ0dGpjZTI4WU5WYXdXWnpVNXlfeFZSS1FjeVdmZnVUSWYwWWF2NUEzM1JJVjR2NGk0UkVZUWFUVkVySjZfT0hNMXlB?oc=5",
+        "evidence": "Branches May Face Disruption",
+        "direction": -1
+      },
+      {
+        "id": "72968806eedeaa73654f",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOejhVYTNUZVVZZUpNT01pTmhmRjY3YjZjV1ExOU1hdXg3MVhuZGl3ZkFFWnpNWER1UkRsLUM0UUNyS0lIa3dUd2szdnNoMjQ2NlJQMm5WYlRsVUs3RDRlOUJtYXpaa3hDazQ0VGhYZG1abWVUT1E4MmptWmhSZUUzTjktaEF1dlZSaTBwV0xLYjMycElabXVvSzVLcEFvMG5JZEdTbXpXY0MxdS04MFZrbHBJLUk0OEFL0gHAAUFVX3lxTE5fRWlqQVFERGlTNUUybV9fRHNsMm95YVN1R3lnSHV1ak5kUTlqWWstYUxpZDF6aEYtWDNZVENZY05tWHlnN2xaOVlkOC1nSnNWbzhzUkpWVmJ5TThwTmF5UXNrdzN1RTJLZWJQa1hBQnp0ZWl1YUpWaVNsczlGVnhuNzZXdzg2d25YMHRVbE8waEc4b044cXlqNFo2M2FFOGhBeTBRVGMzZ2lHTDlQaUpBeDRESEpaWl9uQWIwSlBCQg?oc=5",
+        "evidence": "Bank Strike On December 3",
+        "direction": -1
+      }
+    ],
+    "action": "hold",
+    "issuedAt": "2026-12-05T08:19:58+00:00"
+  },
+  {
+    "symbol": "TCS",
+    "asOfDate": "2026-12-04",
+    "lastClose": 2546.0,
+    "priceReturnPct": -0.002808,
+    "priceOnlyClose": 2545.9285,
+    "recentVolatilityPct": 2.03859,
+    "architecture": "cnn-gru",
+    "shrinkage": 0.25,
+    "status": "experimental",
+    "targetDate": "2026-12-07",
+    "cutoff": "2026-12-05T08:19:58+00:00",
+    "predictedClose": 2550.7431,
+    "newsAdjustmentPct": 0.188932,
+    "newsStatus": "experimental_adjusted",
+    "newsScore": 0.370711,
+    "candidateNewsShiftPct": 0.188932,
+    "klProxy": 0.004295,
+    "epsilon": 0.01,
+    "previewClose": 2550.7431,
+    "evidence": [
+      {
+        "id": "66881e5b04536151dec9",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcWNfbDIweTFBZ1BUZ0hGRG5RaDY0QW03RzUwaUUya2tnRDY4SDB5MkR2czRoblNCYTZfTDgtSDRwNklOS2VFSUNLUEdlU1gyblRJTmtIb284ZV9uMWVKUWluTHJMSjVCejQ1WFRWVnFobmtBTXkwM3laUU1TLWVJRGk2d2ZoUzJEOVVuOWFEY2FxQXJWSXFLWThMVmh4YzN3M2pJVkRwTEtEUjN4ZXEycEpWUC1Fc2xxcXc?oc=5",
+        "evidence": "Names TCS a Leader",
+        "direction": 1
+      },
+      {
+        "id": "b02bcc615cc006c3d125",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVk1DMHg1SHdET3BGS1VGVGY1WkZ0RGxTNENOYTdpRkVNVHhGcWpheUpwXy05Ml9ISzVlYm1JRVNLY0lYZExCamFJbzFVSldEb0ZhcTdGM1NiemJjbml2dERKT1FucGh2TW9rS2R2b3JsZ0MxcXJjdHdrT0E3Z0o0dGF4RFc1ek1JaUt0WkZ1ZTJianMzWUhZNEt6bkNoMld0OURydGt0YVJlcVloUkg2R3pGMUVmVUJSOWlNaw?oc=5",
+        "evidence": "plans three analyst meetings",
+        "direction": 0
+      },
+      {
+        "id": "fda8c73235303991f045",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTzZxcjIyeWtVOUZ5VTVnUDFQSmNQa21tMHY0c1o0YmwyQkhhUzBWTGx5RDZ1UTBzNGh0WGxja0wyUXdpNC1qNXd2OEgxZmxzUElWWEJwRWEyNlVXQmIyX3hfQUN5VnZWS3c1Qm5XM3NNampFNl9PRnI3WDhFUV85YUR1SW1PQnBubktMSXcyMmRTaENmRG9YQk5YSG1pRWdJQWFXSWRXMGtaNkF0cmVz?oc=5",
+        "evidence": "Positioned as a Leader",
+        "direction": 1
+      },
+      {
+        "id": "049d0cb56bfcdcb2fc81",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNUF6VlFzMTE1Z3pYbmdKN1FQd1pqWEZjWjNMS3ZkSWVfc0UyMmVubFFjLXRkSEo2Y3RVT3gtRHFtdHJNRE9PQkNUSi01b3ZtQnBwbEpwcVVWR1gwQ1RhemI4eWFSSVp6RWdDNDRtQW1QaGgxeVdMSlRNbFYwSzF1NmJZVlozbzlkYVF4Q0NNVW03WkV4bUlfVFl0LWV3UU1HcF82VUNob2xnQWM?oc=5",
+        "evidence": "Payments Stop After Switch to Tata Consultancy Services",
+        "direction": -1
+      }
+    ],
+    "action": "hold",
+    "issuedAt": "2026-12-05T08:19:58+00:00"
+  },
+  {
+    "symbol": "ULTRACEMCO",
+    "asOfDate": "2026-12-04",
+    "lastClose": 11869.0,
+    "priceReturnPct": 0.169032,
+    "priceOnlyClose": 11889.0794,
+    "recentVolatilityPct": 1.613006,
+    "architecture": "lstm",
+    "shrinkage": 1.0,
+    "status": "experimental",
+    "targetDate": "2026-12-07",
+    "cutoff": "2026-12-05T08:19:58+00:00",
+    "predictedClose": 11913.0218,
+    "newsAdjustmentPct": 0.201179,
+    "newsStatus": "experimental_adjusted",
+    "newsScore": 0.498892,
+    "candidateNewsShiftPct": 0.201179,
+    "klProxy": 0.007778,
+    "epsilon": 0.01,
+    "previewClose": 11913.0218,
+    "evidence": [
+      {
+        "id": "1670e14b45cb59739490",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRnZaaVpaclA4clF2YnRXdXV3R25LWTNhZnZWRTRteWlsWXE0U2tSVllZRTBwaEk1azU1MzA3NEdrRE4tRWdsWWU1c210S0ZDUGNFREUteFFDbFY1VjdiLWd0U0JnWU1DY25hVVpIX3hXQ2otUkw3SUEyQ1N5NUZndEl0dlprTnNoNlMyYkhHVWl2a0FOd09zaE1vcHkyTkJ3aG9fb085aVhKRXYzZXhQNEpUd2E4TFBzOGU4VF9uZlVLd0RIdEROMUUzRUpWaTFaMkY2bWhQM3h1ejVfVjBCSThENVM?oc=5",
+        "evidence": "UltraTech Cement, Dalmia Bharat Among MOFSL's Seven Picks",
+        "direction": 1
+      },
+      {
+        "id": "5bd1b450072fc26363db",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYmE0VXdrWVB2MVBWRGU2UEJ3QUZQdzVpLWpxUXY5czh3cV81MGVldGVpT2MwX2NETGlwdFd5Vlgya1ZJU2RFRTVGcTJBUExZamVieG1fSG9rUWZjZFlZZFNDQzY2bXNRUmw2VDVieVcwWDh4QTM5eDFWYkUtejZQc2dpWFBfREVPbjg0ZFEtbnhObUI5RjZKRUdyMnZxSFd6QnV0SG5BeFlzZVJVeWN4TkxxS1A3ZkVQbzBTMXoxMk1OVHM?oc=5",
+        "evidence": "Q3 FY27 Board Meeting Date",
+        "direction": 0
+      },
+      {
+        "id": "379ceab9439cd14bc8a7",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQkI0d1hTdWdoNlhob0ZDVTZjYWtzMy1NNTF2YnRUdVJuWVhsd0lGRUxfLUNaN3pnODhDV2xsN0wwcUJlSWYweHd2WlB6bXBpVi00eVlxX3dpQllhUkY5Z1FCeUM4eURtczRNY05kc3JZX09xb0h5REFKWnMzWlVFLXZQMVJNVW02cTVVM1JVcW9NUThEc2JLZmZ6SW11cDBhZVdhWXExaHFDN0FtSmZkdlRkb2dzSjFwMDlVc3puUjV1di02R2c?oc=5",
+        "evidence": "sends report access link to unregistered shareholders",
+        "direction": 0
+      }
+    ],
+    "action": "hold",
+    "issuedAt": "2026-12-05T08:19:58+00:00"
+  }
+]
