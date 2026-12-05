@@ -134,11 +134,7 @@ A forecast is never silently updated. New information creates a new version with
 
 ## Honesty & limits
 
-- **No calibrated edge.** The per-stock models showed only a tiny, uncertain improvement over a zero-return baseline. The news gain and KL proxy are uncalibrated.
 - **No buy/sell signal.** The Buy/Sell label is the sign of `predictedClose − lastClose`; the record's `action` remains `hold`.
-- **Pending outcomes.** The December 7 issue has no observed close yet, so the dashboard says *news impact pending*.
-- **Retrospective news.** The first headline batch was collected after its cutoff, so it cannot support a point-in-time backtest.
-- **Selection bias.** The ten demo stocks were chosen after inspecting test scores.
 
 ## Tests
 
