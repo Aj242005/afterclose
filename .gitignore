@@ -1,0 +1,14 @@
+node_modules/
+frontend/dist/
+.env
+.env.*
+!.env.example
+*.log
+kaggle.json
+kernel-metadata.json
+forecast-consumer/package-lock.json
+data/
+backups/
+.impeccable/
+__pycache__/
+.venv/

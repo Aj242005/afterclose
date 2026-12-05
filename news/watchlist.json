@@ -1,0 +1,12 @@
+{
+  "ASIANPAINT": ["Asian Paints"],
+  "HDFCBANK": ["HDFC Bank"],
+  "HINDUNILVR": ["Hindustan Unilever", "HUL"],
+  "ICICIBANK": ["ICICI Bank"],
+  "KOTAKBANK": ["Kotak Mahindra Bank", "Kotak Bank"],
+  "LT": ["Larsen & Toubro", "L&T"],
+  "RELIANCE": ["Reliance Industries"],
+  "SBIN": ["State Bank of India", "SBI"],
+  "TCS": ["Tata Consultancy Services", "TCS"],
+  "ULTRACEMCO": ["UltraTech Cement"]
+}

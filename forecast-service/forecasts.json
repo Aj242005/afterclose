@@ -1,0 +1,36 @@
+[
+  {
+    "exchange": "DEMO",
+    "symbol": "ALPHA",
+    "asOf": "2026-12-04T16:00:00+05:30",
+    "targetDate": "2026-12-07",
+    "lastClose": 100,
+    "predictedClose": 100.4,
+    "low": 98.5,
+    "high": 102.3,
+    "upProbability": 0.54,
+    "action": "hold",
+    "modelVersion": "demo-0",
+    "priceOnlyClose": 100.4,
+    "newsAdjustment": 0,
+    "evidence": [],
+    "status": "demo"
+  },
+  {
+    "exchange": "DEMO",
+    "symbol": "BETA",
+    "asOf": "2026-12-04T16:00:00+05:30",
+    "targetDate": "2026-12-07",
+    "lastClose": 200,
+    "predictedClose": 199.2,
+    "low": 195.4,
+    "high": 203.1,
+    "upProbability": 0.46,
+    "action": "hold",
+    "modelVersion": "demo-0",
+    "priceOnlyClose": 199.2,
+    "newsAdjustment": 0,
+    "evidence": [],
+    "status": "demo"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "name": "stock-forecast-consumer",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "demo": "node demo.js"
+  },
+  "dependencies": {
+    "@graft/npm-stock-forecast-service": "^0.1.2"
+  }
+}
