@@ -6,7 +6,7 @@ Afterclose is a research dashboard for ten NSE stocks. It forecasts one thing 鈥
 
 Built for people who want to see the reasoning, not a black box.
 
-> **Experimental research prototype.** Forecasts are uncalibrated, outcomes are still pending, and no trading edge has been established. This is not investment advice.
+> **Experimental research prototype.** : This is not investment advice.
 
 `status: experimental` 路 `stack: React 路 Node 路 Python` 路 `runtime: Docker`
 
