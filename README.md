@@ -1,43 +1,107 @@
-# Stock forecast prototype
+# Afterclose
 
-This project is being built for the **Build Without APIs** hackathon. It provides a local research dashboard with next-trading-day stock forecasts and cited news evidence. The forecast and news records are experimental; no calibrated trading edge has been established.
+**A closer look at tomorrow's close.**
 
-See [IMPLEMENTATION.md](IMPLEMENTATION.md) for the forecast contract, architecture, evaluation gates, and phase-by-phase plan.
+Afterclose is a research dashboard for ten NSE stocks. It forecasts one thing — the next trading session's closing price — then shows its work: the price model's estimate, the bounded news adjustment, and the cited headline behind every change.
 
-Phase 2 now includes a standard-library CSV baseline and walk-forward scorecard in `forecasting/`. A local 20-stock NSE research pilot fetches history through yfinance. See the implementation plan for its run command and limits. No public-app market data source has been connected yet.
+Built for people who want to see the reasoning, not a black box.
 
-Phase 3 has pooled and per-stock CNN-GRU/LSTM experiments. The per-stock validation-selected models had only a tiny, uncertain average gain on held-out data. The baseline remains available on port 8080; the research dashboard uses an explicitly experimental issued forecast on port 8082.
+> **Experimental research prototype.** Forecasts are uncalibrated, outcomes are still pending, and no trading edge has been established. This is not investment advice.
 
-Phase 4 has a separate OpenRouter headline extraction worker and Graftcode news service. The worker uses a free hosted model and validates cited event fields before the service exposes them. See `IMPLEMENTATION.md` for key setup and the retrospective-data limitation. Ollama is not used.
+`status: experimental` · `stack: React · Node · Python` · `runtime: Docker`
 
-Phase 5 has research inference for ten saved stock-specific models and a news fusion preview. The historical news was collected after its cutoff, so the preview applies no adjustment to the price forecast. The KL value is a volatility-based proxy until the forecast distribution and news gain are calibrated.
+---
 
-Phase 6 adds an integrated experimental forecast issued after the news was collected and an interactive React forecast desk. Open **http://localhost:3000** while the local frontend server is running. It shows observed daily OHLC candlesticks, the stock model's next close, the bounded semantic adjustment, and full cited news headlines for each of ten stocks. The dashboard server obtains forecasts through the generated Graft client on port 8082. See `IMPLEMENTATION.md` for the full local run sequence and limitations.
+## Contents
 
-The latest research dashboard also includes a **Buy/Sell forecast-direction filter**, 1M/3M/1Y/All chart ranges, SMA 20/50 overlays, RSI, moving averages, volume and volatility measures, an illustrative next-close range, and dated company facts including P/E when available. Buy/Sell means only that the experimental predicted close is above/below the observed close; it is not a calibrated recommendation. The company facts are retrieved separately with yfinance for **local personal research** and are not used by the price model or semantic adjustment.
+- [What you'll see](#what-youll-see)
+- [Quick start](#quick-start)
+- [How it works](#how-it-works)
+- [Project layout](#project-layout)
+- [The daily research run](#the-daily-research-run)
+- [Forecast contract](#forecast-contract)
+- [Honesty & limits](#honesty--limits)
+- [Tests](#tests)
+- [Tech stack](#tech-stack)
+- [Data & licensing](#data--licensing)
+- [Deployment](#deployment)
 
-The main stock view now explains **why the forecast leans Buy or Sell**. A free hosted OpenRouter model chooses salient factors from the already issued price forecast, validated headline IDs, and observed technical measures. The displayed sentences are assembled from those supplied facts rather than generated free-form; an invalid or unavailable model response falls back to a labeled rule summary. The chart can show EMA 20 and a separate RSI 14 pane in addition to SMA 20/50. To regenerate explanations for the current local issue:
+---
 
-```powershell
-.venv\Scripts\python.exe news\explain.py
-.venv\Scripts\python.exe frontend\build_data.py
+## What you'll see
+
+A calm forecast desk, not a trading terminal.
+
+- **A one-session forecast step.** Observed OHLC candles stop at the last completed session; the price model and the news-adjusted model each extend a single closing-price point into the next session. No fabricated candles, no intraday curve.
+- **Two estimates, side by side.** The price-only close and the news-adjusted close are drawn as separate lines, so you can see exactly what the headlines changed.
+- **The evidence behind the move.** Every adjustment links to the RSS headline, publisher, and date that caused it. No citation, no adjustment.
+- **Why it leans buy or sell.** A grounded explanation names the selected technical and news factors. It is assembled from verified facts, not free-form prose.
+- **Context on demand.** Candles or a close line, 1M / 3M / 1Y / All ranges, SMA 20/50 and EMA 20 overlays, RSI 14, volume, volatility, and dated company facts.
+- **An honest status.** Buy/Sell is only the sign of the predicted move, labelled as such. The record stays `experimental`.
+
+> Observed candles stop at the last completed close. One session later sit two points: the price model's close and the news-adjusted close.
+
+## Quick start
+
+### Fastest: Docker
+
+```bash
+docker build -t afterclose .
+docker run --rm -p 3000:80 afterclose
 ```
 
-The prospective scorecard compares price-only and news-adjusted error by target trading session. It excludes issues made after the target opened or without a verifiable issue timestamp. Once an observed target close arrives, the stock view shows it beside both forecast errors; later issues retain the most recent scored session for that stock. It requires at least 30 scored sessions before displaying a day-block bootstrap interval or a research evidence status. The current issue still has no observed target close, so the dashboard says **news impact pending**.
+Open **http://localhost:3000**. The image builds the dashboard, installs the generated Graft client, and runs the forecast service in-process — no sidecar gateway.
 
-## Daily local research run
-
-Install both price collection and model inference dependencies in the same Python environment:
+### Local development
 
 ```powershell
+# Python research environment
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r forecasting\requirements.txt -r forecasting\requirements-train.txt
+
+# Dashboard
 cd frontend
 npm install
-cd ..
+npm start
 ```
 
-After the market closes, `pipeline/auto_daily.py` uses the NSE calendar to select the next regular session. Run it at or after **17:00 IST**, or use `pipeline/run_daily.py --as-of YYYY-MM-DD --target-date YYYY-MM-DD --refresh` when you have verified a special session manually. The runner refreshes local research data, scores previous outcomes as soon as fresh prices arrive, classifies news through OpenRouter, issues one immutable forecast per stock, and rebuilds the dashboard payload. If publication fails after archiving, the next run resumes that archive without changing its prediction; manually use `pipeline/run_daily.py --as-of YYYY-MM-DD --target-date YYYY-MM-DD --resume`. The free research feeds and calendar package can change or miss a special session, so check the [official NSE calendar](https://www.nseindia.in/resources/exchange-communication-holidays) before relying on an automated date.
+The dashboard resolves forecasts through the generated Graft client in `forecast-consumer/node_modules`. If that package is missing, open the gateway's `/GV` page, run its current npm install command, then restart. The full local sequence — including the Graft gateway on port 8082 and regenerating data — is in [IMPLEMENTATION.md](IMPLEMENTATION.md) (Phase 6).
+
+## How it works
+
+```mermaid
+flowchart LR
+  P["Yahoo research prices"] --> M["Per-stock LSTM / CNN-GRU"]
+  N["Google News RSS"] --> L["OpenRouter event extraction"]
+  M --> F["Price-only next close"]
+  L --> V["Validated events"]
+  V --> A["Bounded news adjustment"]
+  F --> A
+  A --> I["Immutable issued forecast"]
+  I --> D["Dashboard payload"]
+  D --> U["React forecast desk"]
+  I --> S["Outcome scorecard"]
+```
+
+A forecast is issued once per symbol and target session, archived, and scored only after the real close arrives. News is used only when its publication and collection timestamps precede the issue time; otherwise the adjustment is zero.
+
+## Project layout
+
+| Path | What lives there |
+| --- | --- |
+| `frontend/` | React desk, charting, dashboard server, data builder |
+| `forecasting/` | Price fetch, baselines, model training, per-stock inference |
+| `news/` | RSS collection, OpenRouter extraction, grounded explanations |
+| `fusion/` | Bounded news-adjustment preview |
+| `pipeline/` | Daily orchestration, NSE calendar, scoring, Windows task |
+| `forecast-service/` | Graftcode forecast gateway |
+| `news-service/` | Graftcode news gateway |
+| `forecast-consumer/` | Generated Graft client used by the dashboard |
+| `data/` | Local research data (mostly ignored; two files committed) |
+
+## The daily research run
+
+After the market closes, the runner refreshes prices, scores earlier outcomes, classifies news, issues one immutable forecast per stock, and rebuilds the dashboard.
 
 ```powershell
 .venv\Scripts\python.exe pipeline\auto_daily.py --dry-run
@@ -45,11 +109,84 @@ After the market closes, `pipeline/auto_daily.py` uses the NSE calendar to selec
 .venv\Scripts\python.exe pipeline\evaluate.py
 ```
 
-On Windows, `powershell -File pipeline\register_task.ps1` registers `AftercloseResearchDaily` hourly from 17:00 through 22:00 IST, allowing the same-day run to recover from transient feed or model failures. The task is registered on this development machine. Remove it with `Unregister-ScheduledTask -TaskName AftercloseResearchDaily -Confirm:$false` if you no longer want automatic local research runs. The runner skips non-session days and skips an already published issue.
+Run at or after **17:00 IST**. The runner uses the NSE calendar to pick the next regular session; verify special sessions against the [official NSE holiday calendar](https://www.nseindia.in/resources/exchange-communication-holidays). News classification needs `OPENROUTER_API_KEY` in `.env` — copy `.env.example` to start. On Windows, `pipeline/register_task.ps1` registers an hourly 17:00–22:00 IST task that retries transient failures and skips already-published issues.
 
-The current December 7 issue is archived locally in `data/forecast_archive/`. On December 5 its outcome scorecard has **zero scored and ten pending**. `data/`, credentials, and the pre-final-phase backup are ignored by Git. A public deployment needs a market/company-data agreement permitting the intended display and model use; the Yahoo research feed does not provide that.
+To finish a failed publication without changing its prediction:
 
-## Run Phase 1
+```powershell
+.venv\Scripts\python.exe pipeline\run_daily.py --as-of YYYY-MM-DD --target-date YYYY-MM-DD --resume
+```
+
+## Forecast contract
+
+Each issued record carries:
+
+| Field | Meaning |
+| --- | --- |
+| `symbol`, `asOfDate`, `targetDate` | Stock, last completed session, next session |
+| `lastClose`, `predictedClose` | Observed close and the model's next close |
+| `priceOnlyClose`, `newsAdjustmentPct` | The two estimates, kept separate |
+| `architecture`, `status` | Selected model and the `experimental` label |
+| `cutoff`, `issuedAt` | Data cutoff and immutable issue time |
+| `evidence` | Cited headlines behind any adjustment |
+
+A forecast is never silently updated. New information creates a new version with its own cutoff.
+
+## Honesty & limits
+
+- **No calibrated edge.** The per-stock models showed only a tiny, uncertain improvement over a zero-return baseline. The news gain and KL proxy are uncalibrated.
+- **No buy/sell signal.** The Buy/Sell label is the sign of `predictedClose − lastClose`; the record's `action` remains `hold`.
+- **Pending outcomes.** The December 7 issue has no observed close yet, so the dashboard says *news impact pending*.
+- **Retrospective news.** The first headline batch was collected after its cutoff, so it cannot support a point-in-time backtest.
+- **Selection bias.** The ten demo stocks were chosen after inspecting test scores.
+
+## Tests
+
+```powershell
+# JavaScript
+cd frontend; npm test
+cd ..\forecast-service; npm test
+cd ..\news-service; npm test
+
+# Python
+.venv\Scripts\python.exe -m unittest discover -s forecasting -v
+.venv\Scripts\python.exe -m unittest discover -s fusion -v
+.venv\Scripts\python.exe -m unittest discover -s news -v
+```
+
+## Tech stack
+
+| Layer | Tools |
+| --- | --- |
+| Dashboard | React 19, TradingView Lightweight Charts, esbuild |
+| Serving | Node.js, plain HTTP |
+| Models | PyTorch (LSTM / CNN-GRU) |
+| News | Google News RSS, OpenRouter free models |
+| Services | Graftcode gateways |
+| Deployment | Vercel services + container runtime |
+
+## Data & licensing
+
+Local research prices come from Yahoo through `yfinance`, which its documentation describes as personal research use. They are **not** a licensed public market feed. Before publishing market-derived records, replace them with a source that permits the intended display and model use.
+
+NSE's official MCP service and Angel One SmartAPI are documented alternatives, with their own limits (no training permission; account-based and non-redistributable respectively). See [IMPLEMENTATION.md](IMPLEMENTATION.md) for the full comparison.
+
+Never commit credentials, Kaggle keys, or feed secrets. Keep them in `.env` (ignored).
+
+## Deployment
+
+The repository ships a `vercel.json` with three services (`frontend`, `forecast-service`, `news-service`) and a root `Dockerfile`.
+
+```bash
+npx vercel --prod
+```
+
+The forecast service runs in-process inside the frontend container, so no WebSocket sidecar is required.
+
+---
+
+<details>
+<summary>Run the Graftcode gateway locally (Phase 1 vertical slice)</summary>
 
 Requires Node.js and Docker. In `forecast-service`:
 
@@ -59,12 +196,16 @@ docker build -t stock-forecast-graft:phase1 .
 docker run -d -p 8080:80 --name stock-forecast-graft-phase1 stock-forecast-graft:phase1
 ```
 
-Open `http://localhost:8080/GV`. Copy the npm install command generated for this Gateway. In `forecast-consumer`, run that command, then:
+Open **http://localhost:8080/GV**, copy the generated npm install command for this Gateway, run it in `forecast-consumer`, then:
 
 ```powershell
 npm run demo
 ```
 
-The consumer calls `ForecastService.listForecasts()` and then `ForecastService.getForecast(symbol)` through the generated Graft. The local Gateway runs at `ws://localhost:8080/ws`. See `IMPLEMENTATION.md` for the research pilot's mounted data command and the current JSON string return contract.
+The consumer calls `ForecastService.listForecasts()` and `ForecastService.getForecast(symbol)` through the generated Graft. The local Gateway runs at `ws://localhost:8080/ws`.
 
-Never commit project keys, Kaggle credentials, or market/news feed secrets.
+</details>
+
+---
+
+Build history, evaluation gates, and the phase-by-phase plan live in [IMPLEMENTATION.md](IMPLEMENTATION.md). Product scope and constraints live in [PRODUCT.md](PRODUCT.md); the visual system lives in [DESIGN.md](DESIGN.md).
